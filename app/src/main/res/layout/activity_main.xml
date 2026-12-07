@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#10141A"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NET KEEP-ALIVE"
+        android:textColor="#00E5FF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Auto-refresh connection every 5s"
+        android:textColor="#8A99AD"
+        android:textSize="14sp"
+        android:layout_marginBottom="28dp" />
+
+    <RadioGroup
+        android:id="@+id/intervalGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rb3s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3s"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="16dp" />
+
+        <RadioButton
+            android:id="@+id/rb5s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="5s"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="16dp" />
+
+        <RadioButton
+            android:id="@+id/rb10s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10s"
+            android:textColor="#FFFFFF" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/toggleBtn"
+        android:layout_width="230dp"
+        android:layout_height="60dp"
+        android:backgroundTint="#00E5FF"
+        android:text="START AUTO-REFRESH"
+        android:textColor="#10141A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Status: Stopped"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp" />
+
+</LinearLayout>
