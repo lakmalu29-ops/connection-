@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#10141A"
+    android:background="#0D1117"
     android:gravity="center"
     android:orientation="vertical"
     android:padding="24dp">
@@ -10,26 +10,64 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NET KEEP-ALIVE"
-        android:textColor="#00E5FF"
-        android:textSize="26sp"
+        android:text="HUTCH NET BOOSTER"
+        android:textColor="#FF6B00"
+        android:textSize="24sp"
         android:textStyle="bold"
-        android:layout_marginBottom="8dp" />
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/netTypeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Carrier: Checking..."
+        android:textColor="#8B949E"
+        android:textSize="14sp"
+        android:layout_marginBottom="22dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#161B22"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/speedText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Download: 0 KB/s  |  Upload: 0 KB/s"
+            android:textColor="#00FF88"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Status: Stopped"
+            android:textColor="#E6EDF3"
+            android:textSize="14sp" />
+    </LinearLayout>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Auto-refresh connection every 5s"
-        android:textColor="#8A99AD"
-        android:textSize="14sp"
-        android:layout_marginBottom="28dp" />
+        android:text="Auto-Refresh Interval"
+        android:textColor="#8B949E"
+        android:textSize="13sp"
+        android:layout_marginBottom="8dp" />
 
     <RadioGroup
         android:id="@+id/intervalGroup"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginBottom="24dp">
+        android:layout_marginBottom="22dp">
 
         <RadioButton
             android:id="@+id/rb3s"
@@ -37,7 +75,7 @@
             android:layout_height="wrap_content"
             android:text="3s"
             android:textColor="#FFFFFF"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginEnd="12dp" />
 
         <RadioButton
             android:id="@+id/rb5s"
@@ -46,34 +84,53 @@
             android:checked="true"
             android:text="5s"
             android:textColor="#FFFFFF"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginEnd="12dp" />
 
         <RadioButton
             android:id="@+id/rb10s"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="10s"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp" />
+
+        <RadioButton
+            android:id="@+id/rb15s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15s"
             android:textColor="#FFFFFF" />
     </RadioGroup>
 
     <Button
         android:id="@+id/toggleBtn"
-        android:layout_width="230dp"
-        android:layout_height="60dp"
-        android:backgroundTint="#00E5FF"
+        android:layout_width="250dp"
+        android:layout_height="56dp"
+        android:backgroundTint="#FF6B00"
         android:text="START AUTO-REFRESH"
-        android:textColor="#10141A"
+        android:textColor="#FFFFFF"
         android:textSize="16sp"
         android:textStyle="bold"
-        android:layout_marginBottom="24dp" />
+        android:layout_marginBottom="10dp" />
 
-    <TextView
-        android:id="@+id/statusText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:text="Status: Stopped"
-        android:textColor="#FFFFFF"
-        android:textSize="15sp" />
+    <Button
+        android:id="@+id/boostNowBtn"
+        android:layout_width="250dp"
+        android:layout_height="48dp"
+        android:backgroundTint="#21262D"
+        android:text="REFRESH NOW"
+        android:textColor="#00FF88"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/netSettingsBtn"
+        android:layout_width="250dp"
+        android:layout_height="44dp"
+        android:backgroundTint="#161B22"
+        android:text="NETWORK / DNS SETTINGS"
+        android:textColor="#8B949E"
+        android:textSize="13sp" />
 
 </LinearLayout>
